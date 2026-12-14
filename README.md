@@ -39,6 +39,14 @@ Here's an example of what the application looks like:
 
 For more information or other projects, visit my personal website: [chatgpt.org.uk](https://chatgpt.org.uk)
 
+## Plus Version
+
+See `worker-plus.js`, fix some problem this code fork from  [Real-Address-Generator](https://github.com/Adonis142857/Real-Address-Generator)
+
+Here's an example of what the application looks like:
+
+<img src="plus-example.png" />
+
 ## License
 
 This project is licensed under the MIT License.
